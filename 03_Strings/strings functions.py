@@ -1,0 +1,11 @@
+str="my name is muhammad farooq"
+print(str.endswith("ooq"))
+print(str.endswith("roo"))
+print(str.capitalize())
+print(str.replace("a","o"))
+print(str.replace("farooq","shahzad"))
+print(str.find("s"))
+print(str.find("farooq"))
+print(str.find("b"))
+print(str.count("a"))
+print(str.count("farooq"))

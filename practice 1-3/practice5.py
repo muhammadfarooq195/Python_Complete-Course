@@ -1,0 +1,5 @@
+name1=input("first name:")
+name2=input("last name:")
+fullname=(name1+" "+name2)
+print("full name:", fullname)
+print("length of name:",(len(fullname)))

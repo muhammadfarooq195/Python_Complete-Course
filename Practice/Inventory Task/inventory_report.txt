@@ -1,0 +1,25 @@
+Product: Milk
+Quantity: 8
+Unit: Liter
+Price: 250
+------------------------
+Product: Rice
+Quantity: 25
+Unit: Kg
+Price: 300
+------------------------
+Product: Sugar
+Quantity: 10
+Unit: Kg
+Price: 180
+------------------------
+Product: Cooking Oil
+Quantity: 15
+Unit: Liter
+Price: 550
+------------------------
+Product: Tea
+Quantity: 4
+Unit: Pack
+Price: 250
+------------------------
